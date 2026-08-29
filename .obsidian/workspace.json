@@ -30,12 +30,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "村.md",
+                "file": "2026-08-29.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "村"
+              "title": "2026-08-29"
             }
           }
         ],
@@ -225,11 +225,11 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "38fbfffde67e0f94",
+  "active": "b30d3e28e2bf38e1",
   "lastOpenFiles": [
+    "村.md",
     "欢迎.md",
     "未命名.canvas",
-    "村.md",
     "2026-08-29.md",
     "codex-memory-tests/记忆使用规则_20260829.md",
     "codex-memory-tests/harness连通测试_20260829.md",
